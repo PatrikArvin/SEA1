@@ -1,0 +1,32 @@
+<html>
+    <head>
+        <title></title>
+        <link rel="stylesheet" href="style.css" />
+    </head>
+    <body>
+        <div class="container">
+        <!-- NAVBAR -->
+        <div class="navbar-container">
+            <ul class="ul-navbar">
+                <li class="li-navbar">SEA</li>
+            </ul>
+        </div>
+        <!-- NAVBAR END -->
+
+        <!-- CONTENT 1 -->
+        <div class="content-container">
+            <label for="site-search">Search the site:</label>
+            <input type="search" id="site-search" name="q" />
+            <button onclick="search()">Search</button>
+        </div>
+        <!-- CONTENT 1 END -->
+
+<script>
+function search() {
+    let query = document.getElementById("site-search").value;
+    window.location.href = "https://www.google.com/search?q=" + query;
+}
+</script>
+
+    </body>
+</html>
